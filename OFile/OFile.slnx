@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OFile.Core/OFile.Core.csproj" />
+  <Project Path="OFile.Desktop/OFile.Desktop.csproj" />
+  <Project Path="OFile.Server/OFile.Server.csproj" />
+</Solution>

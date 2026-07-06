@@ -1,0 +1,6 @@
+@OFile.Server_HostAddress = http://localhost:5075
+
+GET {{OFile.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

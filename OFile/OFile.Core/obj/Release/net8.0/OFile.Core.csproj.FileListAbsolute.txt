@@ -1,0 +1,11 @@
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\bin\Release\net8.0\OFile.Core.deps.json
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\bin\Release\net8.0\OFile.Core.dll
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\bin\Release\net8.0\OFile.Core.pdb
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\OFile.Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\OFile.Core.AssemblyInfoInputs.cache
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\OFile.Core.AssemblyInfo.cs
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\OFile.Core.csproj.CoreCompileInputs.cache
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\OFile.Core.dll
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\refint\OFile.Core.dll
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\OFile.Core.pdb
+C:\Users\85745\Documents\trae_projects\OFile\OFile.Core\obj\Release\net8.0\ref\OFile.Core.dll
